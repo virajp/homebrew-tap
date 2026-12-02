@@ -16,15 +16,25 @@
 class ClaudeStatus < Formula
   desc "Status line for Claude Code"
   homepage "https://claude-status.virajp.dev"
-  url "https://github.com/virajp/claude-status/releases/download/v1.3.0/claude-status-darwin-arm64.tar.gz"
-  sha256 "33e56fc50aa99df27fc7013c9412e43161fdbe29f6d8eec0cad4d055adec565d"
+  url "https://github.com/virajp/claude-status/releases/download/v1.3.2/claude-status-darwin-arm64.tar.gz"
+  sha256 "ee4b08bcbe774f6bab4f03da4ed8b6a1153a4eeb6338df5fbff77a2c55e1d017"
   license "MIT"
+
+  # The latest GitHub release, not the newest tag. brew's default `Git`
+  # strategy reads every tag, and the site's `site-v*` line scans as a bare
+  # version — `site-v9` beat `1.3.0`. Pinned by
+  # `the_formula_template_carries_the_whole_contract` in tests/release.rs.
+  # `url :stable` is nested, so `render_formula` does not substitute it.
+  livecheck do
+    url :stable
+    strategy :github_latest
+  end
 
   # No `version`. Homebrew scans it out of the url, and a `version` line beside
   # a version-bearing url is a hard `brew audit` failure. mise's own formula
   # shim cannot scan it — it reads the basename only — which is why the tap
   # also carries `api/formula/claude-status.json`, rendered by
-  # `render_formula_api` in `_scripts/_rust`; mise reads that first.
+  # `render_formula_api` in `_scripts/local.py`; mise reads that first.
 
   # `ArchRequirement` is `fatal true`, so an Intel Mac is refused with "The
   # arm64 architecture is required for this software." rather than installing
