@@ -1,14 +1,14 @@
 {
   "name": "claude-status",
   "tap": "virajp/tap",
-  "versions": { "stable": "1.3.0" },
+  "versions": { "stable": "1.3.2" },
   "revision": 0,
   "keg_only": false,
   "dependencies": [],
   "build_dependencies": [],
   "bottle": {},
-  "urls": { "stable": { "url": "https://github.com/virajp/claude-status/releases/download/v1.3.0/claude-status-darwin-arm64.tar.gz", "checksum": "33e56fc50aa99df27fc7013c9412e43161fdbe29f6d8eec0cad4d055adec565d" } },
+  "urls": { "stable": { "url": "https://github.com/virajp/claude-status/releases/download/v1.3.2/claude-status-darwin-arm64.tar.gz", "checksum": "ee4b08bcbe774f6bab4f03da4ed8b6a1153a4eeb6338df5fbff77a2c55e1d017" } },
   "ruby_source_path": "Formula/claude-status.rb",
-  "ruby_source_checksum": { "sha256": "b12d8b2f7ded51292c7d0feb27018da54755ac2cf46d419653513c99b3567af0" },
-  "tap_git_head": "b76551d53d14a5ae937567b9372e11f404098a24"
+  "ruby_source_checksum": { "sha256": "a54ae77e83409b335db1759d5f26c4a0d5f504d5ac69a8cfc7fb298b536d853b" },
+  "tap_git_head": "54f2fdb65eeb1d07db20997ab9947a4b14a4622a"
 }
